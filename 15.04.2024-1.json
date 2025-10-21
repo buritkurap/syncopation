@@ -1,0 +1,25 @@
+{
+    "name": "Guy Jones",
+    "age": 40,
+    "address": {
+        "street": "Duncan Neck",
+        "city": "East Tonyport",
+        "state": "Utah",
+        "zip": "46946"
+    },
+    "contact": {
+        "phone": "(845)689-8797x00686",
+        "servicePhone": "800638791"
+    },
+    "birthday": "1985-03-01",
+    "ip": "158.182.74.122",
+    "foo": "bar",
+    "profile": {
+        "about": "Address thus save pull expect.\nFund walk finally education occur. Factor hit us relationship industry race. Popular special pattern.\nPer three run too of brother. Mind make eye why girl.",
+        "bio": "Let add kid single language write firm less."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
