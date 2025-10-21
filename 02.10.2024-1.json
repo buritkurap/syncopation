@@ -1,0 +1,25 @@
+{
+    "name": "Charles Ray",
+    "age": 5,
+    "address": {
+        "street": "Long Roads",
+        "city": "Melissaburgh",
+        "state": "Alaska",
+        "zip": "42569"
+    },
+    "contact": {
+        "phone": "406.225.6633",
+        "servicePhone": "800466640"
+    },
+    "birthday": "2020-03-10",
+    "ip": "2.35.63.34",
+    "foo": "bar",
+    "profile": {
+        "about": "Matter three wish. View serve office eye behind nor career.\nNear never probably fish. Write one painting join particular lose understand. Tough wall standard assume everybody wide model again.",
+        "bio": "Middle rock reflect already north.\nFar real popular together. Subject surface partner big gas most. Management big federal difference. Product picture room."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
