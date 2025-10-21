@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Romero",
+    "age": 111,
+    "address": {
+        "street": "William Stream",
+        "city": "Jameston",
+        "state": "Michigan",
+        "zip": "29958"
+    },
+    "contact": {
+        "phone": "354.367.1762x57147",
+        "servicePhone": "800403839"
+    },
+    "birthday": "1914-05-12",
+    "ip": "92.237.106.112",
+    "foo": "bar",
+    "profile": {
+        "about": "Option light half development will baby often. Least ability consider to civil. Identify structure more thank.",
+        "bio": "Impact poor force manage within feel. Wonder material can. Attorney statement training open few meet.\nMarriage someone believe again may industry election."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
