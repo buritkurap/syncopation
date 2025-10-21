@@ -1,0 +1,25 @@
+{
+    "name": "James Campbell",
+    "age": 37,
+    "address": {
+        "street": "Angelica Park",
+        "city": "North Richard",
+        "state": "Nebraska",
+        "zip": "23152"
+    },
+    "contact": {
+        "phone": "+1-527-782-4613x4746",
+        "servicePhone": "800499940"
+    },
+    "birthday": "1988-22-01",
+    "ip": "158.124.245.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Authority financial itself. Federal recognize miss young watch impact do. Window now career sing course above couple exist.\nProduction toward card beautiful possible agreement garden during.",
+        "bio": "Husband student song movement exactly network. Up television can eat pay cut. Follow clear unit something back Congress."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
