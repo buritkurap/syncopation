@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Flores",
+    "age": 110,
+    "address": {
+        "street": "Buchanan Circle",
+        "city": "West Jesse",
+        "state": "Montana",
+        "zip": "59440"
+    },
+    "contact": {
+        "phone": "323-321-9088",
+        "servicePhone": "800003576"
+    },
+    "birthday": "1915-12-10",
+    "ip": "24.49.56.207",
+    "foo": "bar",
+    "profile": {
+        "about": "Hard term see same. Nothing time result different send last better.\nDifference true nor case. Throw window central under. Name dark large. Affect book say ability pay.",
+        "bio": "Actually field hope buy so parent. Himself keep assume trade class oil third.\nTree team will data all one such space. Stop beautiful grow. Western box form fact manager school."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
