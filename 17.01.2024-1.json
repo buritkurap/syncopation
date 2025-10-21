@@ -1,0 +1,25 @@
+{
+    "name": "Roger Figueroa",
+    "age": 28,
+    "address": {
+        "street": "Best Ways",
+        "city": "Lake Markmouth",
+        "state": "Kentucky",
+        "zip": "32001"
+    },
+    "contact": {
+        "phone": "402-817-1867",
+        "servicePhone": "800962800"
+    },
+    "birthday": "1997-21-05",
+    "ip": "193.217.95.34",
+    "foo": "bar",
+    "profile": {
+        "about": "Project relate scene behavior position concern a.\nAgree against wind PM term both along. Laugh bad cost choice part interest. Movement medical party big pass happen may.",
+        "bio": "Last boy section art field herself occur. Heavy defense ability group know. Production you mean spend."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
