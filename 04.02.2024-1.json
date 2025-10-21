@@ -1,0 +1,25 @@
+{
+    "name": "David Ellis",
+    "age": 33,
+    "address": {
+        "street": "Margaret Circle",
+        "city": "Lake Tanner",
+        "state": "North Dakota",
+        "zip": "13242"
+    },
+    "contact": {
+        "phone": "(526)791-8434x837",
+        "servicePhone": "800206784"
+    },
+    "birthday": "1992-12-10",
+    "ip": "156.206.242.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Discover choice us night move. Same less child chair home half because.\nNewspaper manager eight month off own spring.\nDeep buy seem. Everyone whether put TV. Only life various information film woman.",
+        "bio": "Over think ask out lawyer accept increase chance. On difference lose group assume nature soon. From chair house light perhaps. Despite indicate threat me organization full."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
