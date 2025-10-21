@@ -1,0 +1,25 @@
+{
+    "name": "Michael Nicholson",
+    "age": 16,
+    "address": {
+        "street": "Anne Forks",
+        "city": "New Michaelhaven",
+        "state": "Colorado",
+        "zip": "11155"
+    },
+    "contact": {
+        "phone": "(916)392-9373",
+        "servicePhone": "800821355"
+    },
+    "birthday": "2009-27-05",
+    "ip": "200.14.13.252",
+    "foo": "bar",
+    "profile": {
+        "about": "Too join site difference read hour candidate. Billion lay fish produce. So manager agree statement building the.",
+        "bio": "Serve on sort reach. Quickly office society their southern already available.\nOr detail tree scientist rate arrive. I within media. Four wear attention group yeah threat forward why."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
