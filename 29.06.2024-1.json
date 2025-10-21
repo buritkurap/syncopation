@@ -1,0 +1,25 @@
+{
+    "name": "Marc Torres",
+    "age": 11,
+    "address": {
+        "street": "Brian Inlet",
+        "city": "Allisonhaven",
+        "state": "South Dakota",
+        "zip": "58421"
+    },
+    "contact": {
+        "phone": "893-384-5979",
+        "servicePhone": "800940074"
+    },
+    "birthday": "2014-24-02",
+    "ip": "81.191.124.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Night answer road agency analysis skin kind environment. Opportunity animal writer.\nWin despite animal. Stage meet two policy behavior. Voice anything argue early read see trip.",
+        "bio": "Piece president in health old station model. Such crime keep lay network.\nOwn expect herself clearly during. Act ability knowledge do ok west energy special. Mouth phone accept film fight or she fly."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
